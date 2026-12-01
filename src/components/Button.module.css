@@ -1,0 +1,21 @@
+.board{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.reset {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    color: white;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.reset:hover {
+    background-color: #0056b3;
+}   
